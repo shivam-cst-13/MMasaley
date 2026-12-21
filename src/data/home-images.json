@@ -1,0 +1,68 @@
+{
+  "assets": {
+    "header": {
+      "src": "/images/Home/header.png",
+      "alt": "Almonds, cashews, saffron, and cardamom arranged on dark slate"
+    },
+    "bottom": {
+      "src": "/images/Home/bottom.png",
+      "alt": "A selection of premium dry fruits and saffron on a slate board"
+    },
+    "drynuts": {
+      "src": "/images/Home/drynuts.png",
+      "alt": "A generous assortment of almonds and pistachios"
+    },
+    "almonds": {
+      "src": "/images/Home/almonds.jpg",
+      "alt": "Kashmiri almonds in a ceramic bowl"
+    },
+    "cardamom": {
+      "src": "/images/Home/cardmom.jpg",
+      "alt": "Green cardamom pods scattered on a stone surface"
+    },
+    "cashew": {
+      "src": "/images/Home/cashew.png",
+      "alt": "Whole cashews arranged on a light linen cloth"
+    },
+    "spices": {
+      "src": "/images/Home/spices.png",
+      "alt": "A brass mortar surrounded by cinnamon, star anise, cloves, and dried chillies"
+    },
+    "pistachio": {
+      "src": "/images/Home/pista.png",
+      "alt": "A close-up of a pistachio kernel"
+    },
+    "naturalSpices": {
+      "src": "/images/Home/natural_spices.jpg",
+      "alt": "Whole spices arranged with cinnamon, star anise, cardamom, and chillies"
+    },
+    "masala": {
+      "src": "/images/Home/masala.png",
+      "alt": "Traditional masala blends in small bowls"
+    },
+    "saffron": {
+      "src": "/images/Home/kashmiri.jpg",
+      "alt": "Kashmiri saffron threads in a brass bowl"
+    },
+    "kahwa": {
+      "src": "/images/Home/kahwa.jpg",
+      "alt": "Two glasses of Kashmiri kahwa beside a copper kettle"
+    },
+    "halwa": {
+      "src": "/images/Home/halwa.jpg",
+      "alt": "Shahi halwa garnished with nuts and silver leaf"
+    },
+    "biryani": {
+      "src": "/images/Home/biryani.jpg",
+      "alt": "Whole spices blooming in hot ghee in a pan"
+    },
+    "giftHamper": {
+      "src": "/images/Home/gifts_ham.jpg",
+      "alt": "An open green gift chest filled with dry fruits"
+    },
+    "gift": {
+      "src": "/images/Home/gift.png",
+      "alt": "A festive green hamper filled with nuts and dried fruits"
+    }
+  }
+}
